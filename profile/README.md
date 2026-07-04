@@ -1,9 +1,5 @@
 <div align="center">
 
-<img src="nexir-mark.png" alt="Nexir mark" width="112">
-
-# Nexir
-
 **A distributed key-value database, engineered in Rust.**
 
 Redis-protocol native · Raft-replicated · Durably stored · MVCC-transactional
